@@ -29,8 +29,10 @@ public class BuggyProgram {
     // Method 3: loop with bounds (no array)
     public static int sumRange(int start, int end) {
         int sum = 0;
+        int high = Math.min(start, end);
+        int low = Math.max(start,end);
 
-        for (int i = start; i <= end; i++) {
+        for (int i = high; i <= low; ++i) {
             sum += i;
         }
 

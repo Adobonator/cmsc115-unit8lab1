@@ -59,15 +59,16 @@ The test helped identify that if there was an array out of bounds issue to first
 
 ## Which tests in Task3Test were failing before your fix?
 -
-
+The test in Task3Test that was failing was testSumRangeReverseOrder().
 ## What was the issue in the code?
 -
-
+The test was expecting a value of 15 but the actual output was 0. The problem is when the start and end variables values are reversed, meaning start is bigger than end.
 ## What change did you make to fix it?
 -
-
+To fix it, I used the Math.min and Math.max methods to assign the highest and lowest values to new variables named 'int high' and 'int low'. I then modified the loop to use high and low variables instead of start and end.
 ## How did the tests help guide your fix?
 -
+The test helped me identify that the problem lied on the for loop. Because of the values that were passed to sumRange, I could identify that the loop would not run due to the conditional not being met.
 
 ---
 
@@ -75,6 +76,7 @@ The test helped identify that if there was an array out of bounds issue to first
 
 ## Which task was the easiest to fix? Why?
 -
+
 
 ## Which task was the most difficult? Why?
 -
