@@ -41,15 +41,17 @@ The tests helped identify the issues by knowing what the Task1Test expected vers
 
 ## Which tests in Task2Test were failing before your fix?
 -
-
+The tests in Task2Test that were failing were testEmpty(), testOddNumbers() and testSumEvenNumbers(). 
+After fixing the array out of bounds error, I then got, expected 0 with actual output of 1 for testEmpty(); expected 0 with actual output of 1 for testOddNumbers(); expected 12 with actual output of 13 for testSumEvenNumbers().  
 ## What was the issue in the code?
 -
-
+There was an index out of bounds for all the methods in Task2Test and a wrong value assigned to variable 'sum'.
 ## What change did you make to fix it?
 -
-
+On BuggyProgram, I first fixed the for loop conditional operator from '<=' to '<' to fix the array out of bound error. I then changed the initial value of 'int sum' to 0 to fix the rests of the tests in Task2Test.
 ## How did the tests help guide your fix?
 -
+The test helped identify that if there was an array out of bounds issue to first look in the for loop. After that, the first thing that stood out was the testEmpty() method in Task2Test. Because it was expecting 0 and the 'int sum' variable was initialized with 1, the return value was 1 instead of 0.
 
 ---
 
