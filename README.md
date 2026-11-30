@@ -1,10 +1,10 @@
 # Lab Reflection: Unit 8 Lab 1 - Git Version Control + Debugging (BuggyProgram)
 
 ## Student Name
-Enter your name here.
+Ernesto Rivera Betancourt
 
 ## GitHub Repository URL
-Paste your GitHub repository URL here.
+https://github.com/Adobonator/cmsc115-unit8lab1
 
 ---
 
@@ -12,9 +12,10 @@ Paste your GitHub repository URL here.
 
 ## What did you include in this commit?
 -
-
+This commit included all the initials files of BuggyProgram with no changes to them.
 ## What was the purpose of this commit?
 -
+The purpose of this commit was to establish a baseline of the project BuggyProgam.
 
 ---
 
@@ -22,15 +23,17 @@ Paste your GitHub repository URL here.
 
 ## Which tests in Task1Test were failing before your fix?
 -
-
+The tests in Task1Test that were failing were testEdges() and testGrades(). 
 ## What was the issue in the code?
 -
-
+The issue for testEdges() was that it was expecting "Meets" but the actual output was "Does not meet". The method testGrades() was also expecting "Exceeds" but the actual output was "Meets"
 ## What change did you make to fix it?
 -
-
+To fix testEdges I changed the > operator on the conditionals to >=. 
+And to fix testGrades I changed the first return values to "Exceeds" and the second return value to "Meets".
 ## How did the tests help guide your fix?
 -
+The tests helped identify the issues by knowing what the Task1Test expected versus the actual output. It was easy to then go the BuggyProgram and follow along the getGrades() method and see where the problem was occurring.
 
 ---
 
