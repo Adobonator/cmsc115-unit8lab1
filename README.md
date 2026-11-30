@@ -76,19 +76,21 @@ The test helped me identify that the problem lied on the for loop. Because of th
 
 ## Which task was the easiest to fix? Why?
 -
-
+The easies task to fix was Task1Test because it pointed out the strings that were reversed on the BuggyProgram.
 
 ## Which task was the most difficult? Why?
 -
+The most difficult task was Task3Test, I knew the problem was the loop conditional was not being met, but it was trying to figure out a way to determine which value out of the 'start' and 'end' variable was the smallest or biggest. 
 
 ## How did Git help you track your progress through the debugging process?
 -
-
+Personally I did not find it helped me through the debugging process per se because each task was its on individual method that did not affect the others. But I can see the usefulness if one method works fine on its own but down the code something else may prevent it from working. If I were not to remember what changes were previously made, Git would definetly halp track the debugging progress.
 ## Why is it important to make small, frequent commits when debugging code?
 -
-
+It's important to make small, frequent commits because if you were to try and fix all the problems out once and then commit it, it would be harder to debug down the line or if you wanted to reverse the changes, you would be reversing the entire code.
 ## What did you learn about using JUnit tests to guide debugging?
 -
+They are essential for breaking down individually each part/section of a code to test/debug. 
 
 ---
 
@@ -96,6 +98,7 @@ The test helped me identify that the problem lied on the for loop. Because of th
 
 ## What did you complete or update before making this final commit?
 -
-
+I completed all the Tasks#Test and made the appropriate fixes for BuggyProgram while also updating the README.md for documenting each problem and how it was resolved. Each task were individually committed to keep everything organize and track each change made to BuggyProgram. I have also completed the overall reflection.
 ## Why is it useful to document your work after completing a programming task?
 -
+Documenting the work after completing It's important for reminding yourself of what was done or if you ever need to go back for further fixes, you can see what you did previously and not waste time double tapping a completed section of the work. It is also a good way for other people that are collaborating on the same work to verify what was done and pick up where the previous worker left at.
